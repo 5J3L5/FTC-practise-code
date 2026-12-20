@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode;
+package org.firstinspires.ftc.teamcode.firstFewPractises.basicRobotLocation;
 
 public class RobotLocationPractise {
     double angle;
